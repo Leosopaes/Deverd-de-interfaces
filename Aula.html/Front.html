@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site tier list pokemon épico </title>
+    
+    <link rel="icon" type="image/jpeg" href="Images/Cumbal.jpg">
+    <style>
+        
+        html, body {
+            height: 100%;
+        }
+        body {
+            margin: 0;
+            display: flex;
+            align-items: flex-start; 
+            justify-content: center; 
+            padding-top: 3.5rem; 
+            min-height: 100vh;
+            /* Fundo usando a imagem da pasta Images */
+            background-image: url('Images/fundo.jpg');
+            background-size: cover; /* cobre toda a área */
+            background-position: center center; /* centra a imagem */
+            background-repeat: no-repeat;
+            background-attachment: fixed; /* opcional: mantém o fundo fixo ao rolar */
+        }
+        /* Container principal que agrupa título e subtítulo */
+        .page {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 0 1rem; /* pequeno espaçamento nas laterais */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* título centralizado horizontalmente */
+        }
+
+        /* Subtítulo: fica alinhado à esquerda da tela e abaixo do h1 */
+        .subtitle {
+            align-self: flex-start; /* força alinhamento à esquerda dentro de .page */
+            margin-top: 0.8rem;
+            /* Mesma cor do H1 */
+            color: rgb(37, 114, 7);
+            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            font-weight: 600;
+            font-size: 1.05rem;
+            text-align: left;
+            /* Caixa branca ao redor do subtítulo (semelhante ao h1) */
+            background: rgba(255,255,255,0.95);
+            display: inline-block;
+            padding: 0.35rem 0.9rem;
+            border-radius: 8px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.18);
+        }
+        /* Estilo para a imagem grande centralizada abaixo do h2 */
+        .large-center-image {
+            display: block;
+            margin: 1.2rem auto 2rem auto; /* centraliza e dá espaçamento */
+            width: min(90vw, 900px); /* responsiva: 90% da viewport até 900px */
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.28);
+            object-fit: cover;
+        }
+        /* Legenda/Texto centralizado abaixo da imagem com mesma cor/caixa do h1 */
+        .image-caption {
+            display: inline-block;
+            margin: 0 auto 2rem auto;
+            color: rgb(37, 114, 7);
+            background: rgba(255,255,255,0.95);
+            padding: 0.45rem 1rem;
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.22);
+            font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+            font-weight: 600;
+            font-size: 1.15rem;
+            text-align: center;
+        }
+        
+        h1 {
+            color: rgb(37, 114, 7);
+            text-align: center;
+            font-size: 2rem;
+            margin: 0;
+            /* Caixa branca para destacar do fundo */
+            background: rgba(255,255,255,0.95);
+            display: inline-block; /* faz a caixa ajustar ao texto */
+            padding: 0.4rem 1rem; /* mais espaço ao redor do texto */
+            border-radius: 8px;
+            box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+            word-break: break-word;
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <h1>.Sejam bem vindos a minha tier list de pokemon eeeeeee</h1>
+        <h2 class="subtitle" style="font-size: 20px;">Os Pokemons dessa lista são apenas das gens mais antigas: </h2>
+        <!-- Imagem grande centralizada abaixo do h2 -->
+        <img src="Images/Sem título.jpg" alt="Imagem Sem título" class="large-center-image">
+        <!-- Texto centralizado abaixo da imagem -->
+        <div class="image-caption">A tier list contém os pokemons lendários e míticos das gerações porém com a minha opinião pessoal de qual é melhor ou pior</div>
+    </main>
+</body>
+</html>
