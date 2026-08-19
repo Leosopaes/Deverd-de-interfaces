@@ -1,4 +1,4 @@
-Deverd de Interfaces
+Dever de Interfaces
 
 Projeto desenvolvido durante a graduação em Ciência da Computação para praticar o desenvolvimento de interfaces utilizando HTML.
 
